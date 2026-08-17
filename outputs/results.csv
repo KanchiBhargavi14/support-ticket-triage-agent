@@ -1,0 +1,9 @@
+ticket_id,subject,category,urgency,confidence,routing_team,human_review
+T001,Laptop not working,Hardware,High,0.95,Hardware Support,False
+T002,WiFi problem,Network,Medium,0.95,Network Support,False
+T003,Password forgotten,Account,Low,0.95,Identity & Access Team,False
+T004,Application crashing,Software,Medium,0.9,Application Support,False
+T005,Suspicious email,Security,Low,0.95,Security Team,False
+T006,Printer issue,Hardware,Medium,0.95,Hardware Support,False
+T007,Server down,Infrastructure,Critical,0.95,Infrastructure Support,False
+T008,Something is wrong,Other,High,0.5,General IT Support,True

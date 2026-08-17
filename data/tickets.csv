@@ -1,0 +1,9 @@
+ticket_id,subject,description
+T001,Laptop not working,My laptop is not turning on and I cannot work.
+T002,WiFi problem,The office WiFi is not connecting.
+T003,Password forgotten,I forgot my company password and cannot log in.
+T004,Application crashing,The payroll application keeps crashing when I open it.
+T005,Suspicious email,I received a suspicious email asking for my company password.
+T006,Printer issue,The office printer is not printing documents.
+T007,Server down,The production server is completely down and customers cannot access the application.
+T008,Something is wrong,Something is not working properly and I don't know what the problem is.
